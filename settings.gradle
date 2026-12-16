@@ -1,0 +1,2 @@
+rootProject.name = "BarcodeOverlayModern"
+include ':app'
